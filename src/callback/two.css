@@ -1,0 +1,5 @@
+.app { padding: 50px; font-family: sans-serif; min-height: 100vh; }
+.dark { background: #222; color: white; }
+.light { background: white; color: black; }
+input { padding: 8px; margin-bottom: 10px; }
+.list-wrapper { margin-top: 20px; border-top: 1px solid #ccc; }

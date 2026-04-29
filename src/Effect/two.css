@@ -1,0 +1,31 @@
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: system-ui;
+  text-align: center;
+}
+
+.post-box {
+  min-height: 200px;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  background-color: #fcfcfc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background-color: #1a1a1a;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #333;
+}

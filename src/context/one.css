@@ -1,0 +1,7 @@
+.main-wrapper {
+  text-align: center;
+  padding: 50px;
+}
+.light { color: #333; }
+.dark { color: #646cff; }
+body { transition: background 0.3s; }
